@@ -1,0 +1,14 @@
+# Quantum cooling on a narrow strip
+
+> The equilibrium bath requires logarithmic width to realize inverse-size error for a critical multilevel star cooling channel. Only the Hamiltonian of the bath has a geometric locality constraint.
+
+- [Physical question](README.md) gives the result and routes into the proof.
+- [Model and width theorem](science/README.md) defines the critical sum of Boltzmann factors, the ground-input rule, the site and norm bounds and the half-diamond objective.
+- [Necessity](science/strip-converse.md) counts exact energy-shell ranks and tracks the finite-chain clustering constants under column grouping.
+- [Channel realization](science/word-swaps.md) derives the conditional length distance, charge-preserving permutation, dephasing cost and product baseline.
+- [Sufficiency](science/ising-construction.md) gives the local energy tables, finite contour estimate, common-count Fourier argument and deterministic design selection.
+- [Study route](learning/MILESTONES.md) and [worked example](learning/BRIDGE.md) connect the system to the thermal-operations review and a four-site bath.
+- [Related work](references/RELATED_WORK.md) separates the inherited dimension result, the chain theorem and the new width requirement.
+- [Finite verification](verification/README.md) gives commands, expected results and limits of the checks.
+
+The target maps ground inputs to the excited mixture and preserves the Gibbs state. The logarithmic threshold concerns width in order, with a global control and an exact Gibbs state supplied. The construction makes no time, robustness or efficient preparation claim.
